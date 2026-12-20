@@ -99,6 +99,6 @@ Sesuaikan `USERNAME` dengan username GitHub pemilik repository.
 
 ## 👨‍💻 Pengembangan
 
-Project ini dibuat untuk memenuhi tugas mata kuliah Pengembangan Aplikasi Android dengan menerapkan materi pembelajaran dari pertemuan 1 sampai 5.
+Project ini dibuat untuk memenuhi UTS mata kuliah Pemrograman Bergerak dengan menerapkan materi pembelajaran dari pertemuan 1 sampai 7.
 
 **BookSpace — Your Library, Your Knowledge.**
