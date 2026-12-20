@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BookSpace</string>
+    <string name="app_tagline">Your Library, Your Knowledge</string>
+    <string name="app_description">Temukan dunia pengetahuan dalam satu aplikasi.</string>
+
+    <string name="welcome">Selamat Datang</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="select_status">Pilih Status</string>
+
+    <string name="role_admin">Admin</string>
+    <string name="role_user">User</string>
+
+    <string name="menu_home">Beranda</string>
+    <string name="menu_catalog">Katalog</string>
+    <string name="menu_profile">Profil</string>
+
+    <string name="book_available">Tersedia</string>
+    <string name="book_borrowed">Dipinjam</string>
+    <string name="search_book">Cari buku...</string>
+
+    <string name="access_full">Akses Penuh</string>
+    <string name="access_limited">Akses Terbatas</string>
+</resources>

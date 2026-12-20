@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.BookSpace" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+
+        <item name="colorPrimary">#1E3A5F</item>
+        <item name="colorPrimaryVariant">#152B46</item>
+        <item name="colorSecondary">#3B82F6</item>
+        <item name="android:statusBarColor">#152B46</item>
+        <item name="android:navigationBarColor">#F8FAFC</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.BookSpace" parent="Base.Theme.BookSpace" />
+</resources>
